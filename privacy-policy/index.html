@@ -5,58 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>FocusTide — Privacy Policy</title>
   <meta name="description" content="Privacy Policy for FocusTide, a Pomodoro focus timer by Vijay Bheda." />
-  <style>
-    :root {
-      --bg: #f7f4ef;
-      --ink: #1c1917;
-      --muted: #57534e;
-      --accent: #c2410c;
-      --line: rgba(28, 25, 23, 0.12);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-      background:
-        radial-gradient(1200px 600px at 10% -10%, #fed7aa 0%, transparent 55%),
-        radial-gradient(900px 500px at 100% 0%, #fecaca 0%, transparent 50%),
-        var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-    h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 0.25rem; letter-spacing: -0.02em; }
-    .meta { color: var(--muted); margin: 0 0 2rem; }
-    h2 { font-size: 1.25rem; margin: 2rem 0 0.6rem; padding-top: 0.5rem; border-top: 1px solid var(--line); }
-    h3 { font-size: 1.05rem; margin: 1.25rem 0 0.4rem; }
-    p, li { font-size: 1rem; }
-    table { width: 100%; border-collapse: collapse; margin: 0.75rem 0 1rem; font-size: 0.95rem; }
-    th, td { border: 1px solid var(--line); padding: 0.55rem 0.65rem; text-align: left; vertical-align: top; }
-    th { background: rgba(255,255,255,0.7); }
-    a { color: var(--accent); }
-    .note {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 0.85rem;
-      padding: 0.9rem 1rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-    nav.links { margin: 0 0 1.5rem; font-size: 0.95rem; }
-  </style>
+  <link rel="icon" type="image/png" href="../assets/img/app_icon.png" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
 </head>
-<body>
-  <main>
+<body class="legal-page" data-stage="focus">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__deep"></div>
+    <div class="ambient__glow"></div>
+  </div>
+
+  <header class="site-nav">
+    <a class="site-nav__brand" href="../">
+      <img src="../assets/img/app_icon.png" width="36" height="36" alt="" />
+      FocusTide
+    </a>
+    <nav class="site-nav__links" aria-label="Primary">
+      <a href="../#features">Features</a>
+      <a href="./" aria-current="page">Privacy</a>
+      <a href="../support/">Support</a>
+      <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.pomodoro.focustide" rel="noopener">Get app</a>
+    </nav>
+  </header>
+
+  <main class="legal-wrap">
     <h1>Privacy Policy — FocusTide</h1>
     <p class="meta">
       Effective date: 2026-11-26 · Last updated: 2026-11-26 · Version 1.3<br />
       App: FocusTide (Android &amp; iOS) · Package: <code>com.pomodoro.focustide</code>
     </p>
-
-    <nav class="links">
-      <a href="../support/">Support</a> ·
-      <a href="../">Home</a>
-    </nav>
 
     <p class="note">
       Developer: <strong>Vijay Bheda</strong> (individual) ·
@@ -243,5 +219,22 @@
       public HTTPS URL with no login wall.
     </p>
   </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <strong style="font-family: var(--font-display);">FocusTide</strong>
+        <p class="site-footer__meta" style="margin: 0.35rem 0 0;">
+          Vijay Bheda ·
+          <a href="mailto:bhedavijay489@gmail.com">bhedavijay489@gmail.com</a>
+        </p>
+      </div>
+      <nav class="site-nav__links" aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="../privacy-policy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

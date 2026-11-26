@@ -3,56 +3,173 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FocusTide — Legal</title>
-  <meta name="description" content="Legal and support pages for FocusTide by Vijay Bheda." />
-  <style>
-    :root {
-      --bg: #f7f4ef;
-      --ink: #1c1917;
-      --muted: #57534e;
-      --accent: #c2410c;
-      --card: #ffffff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-      background:
-        radial-gradient(1200px 600px at 10% -10%, #fed7aa 0%, transparent 55%),
-        radial-gradient(900px 500px at 100% 0%, #fecaca 0%, transparent 50%),
-        var(--bg);
-      color: var(--ink);
-      line-height: 1.55;
-    }
-    main { max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-    h1 { font-size: clamp(2rem, 5vw, 2.5rem); margin: 0 0 0.35rem; letter-spacing: -0.02em; }
-    .lede { color: var(--muted); margin: 0 0 2rem; }
-    a.card {
-      display: block;
-      background: var(--card);
-      border: 1px solid rgba(28, 25, 23, 0.08);
-      border-radius: 1rem;
-      padding: 1.15rem 1.25rem;
-      margin-bottom: 0.85rem;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    a.card strong { color: var(--accent); }
-    a.card span { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 0.25rem; }
-  </style>
+  <title>FocusTide — Pomodoro focus timer</title>
+  <meta name="description" content="FocusTide is a local-first Pomodoro timer with stage colors, stats, and optional diagnostics. By Vijay Bheda." />
+  <link rel="icon" type="image/png" href="assets/img/app_icon.png" />
+  <link rel="stylesheet" href="assets/css/site.css" />
 </head>
-<body>
-  <main>
-    <h1>FocusTide</h1>
-    <p class="lede">Legal pages for the FocusTide Pomodoro focus timer. Developer: Vijay Bheda.</p>
-    <a class="card" href="./privacy-policy/">
-      <strong>Privacy Policy</strong>
-      <span>How FocusTide handles on-device data and optional diagnostics.</span>
+<body data-stage="focus">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__deep"></div>
+    <div class="ambient__glow"></div>
+  </div>
+
+  <header class="site-nav">
+    <a class="site-nav__brand" href="./">
+      <img src="assets/img/app_icon.png" width="36" height="36" alt="" />
+      FocusTide
     </a>
-    <a class="card" href="./support/">
-      <strong>Support</strong>
-      <span>Contact and common questions.</span>
-    </a>
-  </main>
+    <nav class="site-nav__links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="privacy-policy/">Privacy</a>
+      <a href="support/">Support</a>
+      <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.pomodoro.focustide" rel="noopener">Get app</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero__copy reveal">
+      <p class="hero__eyebrow">Local-first Pomodoro</p>
+      <h1>Ride the tide of focus</h1>
+      <p class="hero__lede">
+        Stage-colored timer, 90-day stats, and quiet breaks—no accounts, no ads. Your sessions stay on your device.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.pomodoro.focustide" rel="noopener">Get on Google Play</a>
+        <a class="btn btn--ghost" href="#cycle">See the cycle</a>
+      </div>
+      <div class="hero__chips" role="list">
+        <span class="chip chip--focus" role="listitem">Focus</span>
+        <span class="chip chip--short" role="listitem">Short break</span>
+        <span class="chip chip--long" role="listitem">Long break</span>
+      </div>
+    </div>
+    <div class="hero__visual reveal">
+      <div class="phone-frame" data-parallax="phone">
+        <img src="assets/img/01_focus_tide.png" width="280" height="607" alt="FocusTide focus stage on Android" />
+      </div>
+      <div class="hero__tide" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="cycle" class="section">
+    <p class="section__label reveal">The rhythm</p>
+    <h2 class="reveal">Classic Pomodoro cycle</h2>
+    <p class="section__intro reveal">
+      Focus, breathe, and reset. Each stage gets its own color so you always know where you are in the flow.
+    </p>
+    <div class="cycle-steps">
+      <article class="cycle-step cycle-step--focus reveal">
+        <h3>Focus</h3>
+        <p>Deep work in Focus red. Skip or complete to earn stats when you finish a full focus stage.</p>
+      </article>
+      <article class="cycle-step cycle-step--short reveal">
+        <h3>Short break</h3>
+        <p>Step away in Short green. Auto-resume can bring you back when you are ready.</p>
+      </article>
+      <article class="cycle-step cycle-step--long reveal">
+        <h3>Long break</h3>
+        <p>Recover in Long blue after several focus rounds—your timer, your durations.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="tide-demo" class="section">
+    <p class="section__label reveal">Rising tide</p>
+    <h2 class="reveal">Stage colors shift as you scroll</h2>
+    <p class="section__intro reveal">
+      The page mirrors the app: ambient wash and accents follow focus, short, and long—like water rising through the day.
+    </p>
+    <div class="tide-demo">
+      <div class="tide-bar reveal" aria-hidden="true">
+        <div class="tide-bar__fill"></div>
+      </div>
+      <div class="reveal">
+        <p>
+          On device, the timer surface, sounds, and optional stage notifications match the active stage. Here, scroll through
+          <strong>cycle</strong>, <strong>stages</strong>, and this demo to feel the theme change.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages" class="section">
+    <p class="section__label reveal">In the app</p>
+    <h2 class="reveal">Three surfaces, one calm home</h2>
+    <p class="section__intro reveal">Screenshots from FocusTide on Android—focus, short break, and long break.</p>
+    <div class="stage-panels">
+      <article class="stage-panel stage-panel--focus reveal">
+        <div class="stage-panel__head">Focus</div>
+        <img src="assets/img/01_focus_tide.png" width="360" height="640" alt="Focus timer screen" loading="lazy" />
+      </article>
+      <article class="stage-panel stage-panel--short reveal">
+        <div class="stage-panel__head">Short break</div>
+        <img src="assets/img/02_short_break.png" width="360" height="640" alt="Short break screen" loading="lazy" />
+      </article>
+      <article class="stage-panel stage-panel--long reveal">
+        <div class="stage-panel__head">Long break</div>
+        <img src="assets/img/03_long_break.png" width="360" height="640" alt="Long break screen" loading="lazy" />
+      </article>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <p class="section__label reveal">Features</p>
+    <h2 class="reveal">Stats, settings, menu</h2>
+    <p class="section__intro reveal">Everything you need without signing in.</p>
+    <div class="feature-grid">
+      <article class="feature-card reveal">
+        <div>
+          <h3>90-day focus grid</h3>
+          <p>See streaks and daily focus at a glance. Share from the sheet when you want to celebrate progress.</p>
+        </div>
+        <img src="assets/img/05_statistics.png" width="240" height="427" alt="Statistics screen" loading="lazy" />
+      </article>
+      <article class="feature-card reveal">
+        <div>
+          <h3>Preferences</h3>
+          <p>Durations, auto-resume, reminders, sounds, and optional diagnostics—off by default.</p>
+        </div>
+        <img src="assets/img/04_preferences.png" width="240" height="427" alt="Preferences screen" loading="lazy" />
+      </article>
+      <article class="feature-card reveal">
+        <div>
+          <h3>Menu &amp; what’s new</h3>
+          <p>Privacy and support links, version info, and an on-demand changelog when you are curious.</p>
+        </div>
+        <img src="assets/img/06_menu.png" width="240" height="427" alt="Menu screen" loading="lazy" />
+      </article>
+    </div>
+
+    <aside class="privacy-strip reveal" style="margin-top: 2.5rem;">
+      <h3 style="font-family: var(--font-display); margin: 0 0 0.5rem;">Privacy first</h3>
+      <p style="margin: 0; color: var(--ink-muted);">
+        No accounts. Timer data stays on your device. Optional Firebase diagnostics only if you turn them on in Preferences.
+      </p>
+      <ul>
+        <li><a href="privacy-policy/">Read the Privacy Policy</a></li>
+        <li><a href="support/">Support &amp; contact</a></li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <strong style="font-family: var(--font-display);">FocusTide</strong>
+        <p class="site-footer__meta" style="margin: 0.35rem 0 0;">
+          Vijay Bheda ·
+          <a href="mailto:bhedavijay489@gmail.com">bhedavijay489@gmail.com</a>
+        </p>
+      </div>
+      <nav class="site-nav__links" aria-label="Footer">
+        <a href="privacy-policy/">Privacy</a>
+        <a href="support/">Support</a>
+        <a href="https://play.google.com/store/apps/details?id=com.pomodoro.focustide" rel="noopener">Google Play</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/motion.js" defer></script>
 </body>
 </html>
