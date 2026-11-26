@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FocusTide — Legal</title>
+  <meta name="description" content="Legal and support pages for FocusTide by Vijay Bheda." />
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #c2410c;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #fed7aa 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #fecaca 0%, transparent 50%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main { max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: clamp(2rem, 5vw, 2.5rem); margin: 0 0 0.35rem; letter-spacing: -0.02em; }
+    .lede { color: var(--muted); margin: 0 0 2rem; }
+    a.card {
+      display: block;
+      background: var(--card);
+      border: 1px solid rgba(28, 25, 23, 0.08);
+      border-radius: 1rem;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 0.85rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    a.card strong { color: var(--accent); }
+    a.card span { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 0.25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FocusTide</h1>
+    <p class="lede">Legal pages for the FocusTide Pomodoro focus timer. Developer: Vijay Bheda.</p>
+    <a class="card" href="./privacy-policy/">
+      <strong>Privacy Policy</strong>
+      <span>How FocusTide handles on-device data and optional diagnostics.</span>
+    </a>
+    <a class="card" href="./support/">
+      <strong>Support</strong>
+      <span>Contact and common questions.</span>
+    </a>
+  </main>
+</body>
+</html>
